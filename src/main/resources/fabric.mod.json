@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "hittype",
+  "version": "1.0.0",
+  "name": "Hit Type",
+  "description": "Shows whether your next hit will be KB, SWEEP, CRIT or PICK.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.hittype.HitTypeClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
